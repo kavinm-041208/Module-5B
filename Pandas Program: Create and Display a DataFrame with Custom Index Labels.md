@@ -36,5 +36,15 @@ print(df)
 ~~~
 
 ## Output
+~~~
+     name  score  attempts qualify
+a     Anu   85.5         1     yes
+b    Bala   90.0         2     yes
+c  Charan   78.5         1      no
+d   Divya   88.0         3     yes
+e    Esha   92.5         1     yes
+~~~
 
 ## Result
+
+The Pandas program successfully creates and displays a DataFrame from a dictionary using custom index labels.
