@@ -45,3 +45,5 @@ Updated Array:
  ~~~
 
 ## Result
+
+The NumPy program successfully deletes the second column of a 2D array and inserts a new column at the same position.
