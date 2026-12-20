@@ -27,5 +27,10 @@ print("Indices where x >= y:", indices[0])
 ~~~
 
 ## Output
+~~~
+Array x: [10 20 30 40 50]
+Array y: [ 5 25 30 35 60]
+Indices where x >= y: [0 2 3]
+~~~
 
 ## Result
