@@ -34,3 +34,4 @@ Indices where x >= y: [0 2 3]
 ~~~
 
 ## Result
+The NumPy program successfully finds the indices where elements of array x are greater than or equal to the corresponding elements of array y.
