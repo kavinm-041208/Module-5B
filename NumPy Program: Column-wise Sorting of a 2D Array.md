@@ -37,4 +37,27 @@ print(sorted_arr)
 
 ## Output
 
+~~~
+Enter number of rows: 3
+Enter number of columns: 3
+Enter array elements:
+9
+2
+7
+4
+8
+1
+6
+3
+5
+Original Array:
+[[9 2 7]
+ [4 8 1]
+ [6 3 5]]
+Column-wise Sorted Array:
+[[4 2 1]
+ [6 3 5]
+ [9 8 7]]
+~~~
+
 ## Result
