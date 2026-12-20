@@ -61,3 +61,4 @@ Column-wise Sorted Array:
 ~~~
 
 ## Result
+The NumPy program successfully sorts the elements of each column in a 2D array in ascending order.
